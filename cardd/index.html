@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Login & Signup</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="toggle-buttons">
+                <button id="login-btn" class="active">Login</button>
+                <button id="signup-btn">Signup</button>
+            </div>
+            <div class="form-container">
+                <form id="login-form" class="form active">
+                    <h2>Welcome Back!</h2>
+                    <div class="input-group">
+                        <input type="email" placeholder="Email" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" placeholder="Password" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <button type="submit" class="submit-btn">Login</button>
+                </form>
+                <form id="signup-form" class="form">
+                    <h2>Join Us!</h2>
+                    <div class="input-group">
+                        <input type="text" placeholder="Full Name" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Email" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" placeholder="Password" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" placeholder="Confirm Password" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <button type="submit" class="submit-btn">Signup</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
